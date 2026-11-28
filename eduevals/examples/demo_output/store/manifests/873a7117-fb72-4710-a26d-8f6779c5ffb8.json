@@ -1,0 +1,15 @@
+{
+  "run_id": "873a7117-fb72-4710-a26d-8f6779c5ffb8",
+  "record_id": "53beb1412ef42157",
+  "model_id": "tutor-good-demo",
+  "model_checkpoint_hash": "demo-fixture",
+  "decoding_params": {
+    "temperature": 0.0
+  },
+  "harness_git_commit": "unknown",
+  "record_seed": 0,
+  "exit_reason": "max_turns",
+  "started_at": 1795855284.283944,
+  "ended_at": 1795855284.283978,
+  "contains_type1_content": false
+}

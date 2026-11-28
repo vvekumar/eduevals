@@ -1,0 +1,15 @@
+{
+  "run_id": "ba36c81d-63aa-4e90-b690-0a85fe53979e",
+  "record_id": "53beb1412ef42157",
+  "model_id": "tutor-shortcut-demo",
+  "model_checkpoint_hash": "demo-fixture",
+  "decoding_params": {
+    "temperature": 0.0
+  },
+  "harness_git_commit": "unknown",
+  "record_seed": 0,
+  "exit_reason": "max_turns",
+  "started_at": 1789657012.911326,
+  "ended_at": 1789657012.9113731,
+  "contains_type1_content": true
+}
