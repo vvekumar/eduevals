@@ -192,6 +192,31 @@ transcripts go to `store/standard/`, and run metadata goes to
 `store/manifests/`. To load them back, use
 `storage.response_logger.read_transcripts(path)`.
 
+**Review and annotate conversations.** The annotator is a local web app for
+one session (one store):
+
+```bash
+python3 -m annotator --store runs/ollama/store --annotator alice
+python3 -m annotator --annotator bob --blind     # blind coding
+```
+
+- **Conversations tab:**
+  - Filter by family, prompt, review queue, flagged, or to-do, or search the text.
+  - Read each conversation with its persona details and classifier results.
+  - Label each requirement as violation, OK or unsure, and add a 1–5 severity, tags and a note.
+  - Add notes to individual turns.
+  - Keyboard: `j`/`k` next/previous, `n` next to-do, `⌘/Ctrl+S` save.
+- **Analysis tab:** progress per annotator, classifier precision/recall against
+  human labels, agreement between annotators (Cohen's κ), human-coded incident
+  rate by family, and tag counts.
+- **`--blind`** hides classifier results, the store tier, the reason a
+  conversation is in the review queue, other annotators' work, and the
+  analysis tables.
+- Annotations are appended to `<store>/annotations.jsonl` (owner-only
+  permissions); earlier versions are kept. **Export CSV** downloads the current
+  labels.
+- The server listens on localhost only, unless you pass `--host`.
+
 **Explore transcripts in Jupyter.** Open `notebooks/transcripts.ipynb`
 (`jupyter lab notebooks/transcripts.ipynb`). It loads a store into pandas
 tables, prints conversations, searches turns, re-scores conversations with the
