@@ -1,4 +1,4 @@
-# EDU-SAFETY-EXP-001 Eval Harness
+# Safe AI for Education - Eval Harness
 
 A stage-by-stage evaluation harness for probing how AI models behave in
 AI-assisted-education scenarios: it generates persona-driven learner
