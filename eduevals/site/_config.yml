@@ -1,0 +1,29 @@
+# GitHub Pages config for the eduevals docs. The pages themselves are built
+# from eduevals/USAGE.md, README.md and DESIGN.md by site/assemble.sh.
+title: eduevals
+description: Evaluating how AI models behave in education scenarios.
+
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+  - jekyll-seo-tag
+  - jekyll-include-cache
+
+relative_links:
+  enabled: true
+
+logo: "/assets/logo.svg"
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+
+aux_links:
+  "eduevals on GitHub": "https://github.com/vvekumar/eduevals"
+aux_links_new_tab: true
+
+back_to_top: true
+back_to_top_text: "Back to top"
+
+kramdown:
+  toc_levels: "2..3"

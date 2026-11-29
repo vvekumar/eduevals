@@ -1,0 +1,6 @@
+{%- comment -%}
+  Tab bar linking the documents (every page with a nav_order), in nav_order.
+  Included at the top of each page by site/assemble.sh.
+{%- endcomment -%}
+{%- assign doc_tabs = site.html_pages | where_exp: "p", "p.nav_order != nil" | sort: "nav_order" -%}
+<nav class="doc-tabs" aria-label="Documents">{%- for p in doc_tabs -%}<a class="doc-tab{% if p.url == page.url %} is-active{% endif %}" href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a>{%- endfor -%}</nav>
